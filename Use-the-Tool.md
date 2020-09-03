@@ -13,6 +13,8 @@ All the operations here are performed from a terminal command line inside the to
 **NB!** you should have virtual environment set up.
 
 ## 2. Run the Tool
+* to get help on the tool, run:<br/>
+`python scripts_py/analyse_mrna_display.py --help`
 
 ## 3. Deactivate the Virtual Environment
 * to deactivate virtual environment, run:<br/>
