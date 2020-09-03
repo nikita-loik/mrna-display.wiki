@@ -3,7 +3,7 @@ Since, at this stage this is a command-line tool, there are several steps to tak
 ## 1. Clone The Tool Repository
 If you are not familiar with GitHub, the easiest way for you to get started may be to download the tool repository as a **ZIP** file.
 
-1. go to the [repository homepage](https://github.com/nikita-loik/mrna-display)* 
+1. go to the [repository homepage](https://github.com/nikita-loik/mrna-display)
 2. select a big green button `Code`
 3. from the drop-down menu select the last option `Download ZIP`
 
