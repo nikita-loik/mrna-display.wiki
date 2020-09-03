@@ -7,16 +7,16 @@
 ## Tool Settings
 To run the tool you need to provide certain information using the command tags.
 |tag|example|explanation|
-|:--|:-:|:--|
-|--data_path||path to directory with data|
-|--base_cycle||reference cycle for mRNA-display|
-|--n_top_peptides||number of peptides to be considered|
-|--file_name||name used in analytics files names|
-|--cdna_min_length||minimum expected cDNA length|
-|--cdna_max_length||maximum expected cDNA length|
-|--start_sequenc||start sequence|
-|--stop_sequence||stop sequence|
-|--quality_score||threshold quality score|
+|:--|:--|
+|--data_path|path to directory with data|
+|--base_cycle|reference cycle for mRNA-display|
+|--n_top_peptides|number of peptides to be considered|
+|--file_name|name used in analytics files names|
+|--cdna_min_length|minimum expected cDNA length|
+|--cdna_max_length|maximum expected cDNA length|
+|--start_sequenc|start sequence|
+|--stop_sequence|stop sequence|
+|--quality_score|threshold quality score|
 
 
 ## Tool Options
