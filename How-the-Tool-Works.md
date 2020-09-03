@@ -24,14 +24,14 @@ To run the tool you need to provide certain information using the command tags.
 ## Example
 
 ```shell
-python scripts_py/analyse_mrna_display.py\
---data_path sample_input\
---base_cycle 1\
---n_top_peptides 20\
---file_name phd2_nnk\
---cdna_min_length 24\
+python scripts_py/analyse_mrna_display.py \
+--data_path sample_input \
+--base_cycle 1 \
+--n_top_peptides 20 \
+--file_name phd2_nnk \
+--cdna_min_length 24 \
 --cdna_max_length 36 \
---start_sequence TAATACGACTCACTATAGGGTTAACTTTAAGAAGGAGATATACATATG\
---stop_sequence TGCGGCAGCGGCAGCGGCAGCTAGGACGGGGGGCGGAAA\
+--start_sequence TAATACGACTCACTATAGGGTTAACTTTAAGAAGGAGATATACATATG \
+--stop_sequence TGCGGCAGCGGCAGCGGCAGCTAGGACGGGGGGCGGAAA \
 --quality_score 29
 ```
