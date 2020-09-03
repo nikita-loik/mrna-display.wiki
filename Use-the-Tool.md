@@ -5,5 +5,5 @@
 `cd DEDICATED_FOLDER_PATH/mrna-display-master`
 
 3. to activate virtual environment, run:<br/>
-`source .venv_mrna_display/bin/activate`<br/><br/>
+`source .venv_mrna_display/bin/activate`<br/>
 **NB!** you should have virtual environment set up.
