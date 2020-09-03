@@ -6,7 +6,7 @@
 
 ## Tool Settings
 To run the tool you need to provide certain information using the command tags.
-|tag|example|explanation|
+|tag|explanation|
 |:--|:--|
 |--data_path|path to directory with data|
 |--base_cycle|reference cycle for mRNA-display|
