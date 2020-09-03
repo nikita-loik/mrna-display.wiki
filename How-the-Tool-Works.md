@@ -6,17 +6,17 @@
 
 ## Tool Settings
 To run the tool you need to provide certain information using the command tags.
-|tag|example|
-|:-:|:-:|
-|--data_path||
-|--base_cycle||
-|--n_top_peptides||
-|--file_name||
-|--cdna_min_length||
-|--cdna_max_length||
-|--start_sequenc||
-|--stop_sequence||
-|--quality_score||
+|tag|example|explanation|
+|:--|:-:|:-:|
+|--data_path||path to directory with mRNA-display NGS data|
+|--base_cycle||reference cycle for mRNA-display|
+|--n_top_peptides||number of most abundant peptides in base cycle to be included in graphs|
+|--file_name|||
+|--cdna_min_length|||
+|--cdna_max_length|||
+|--start_sequenc|||
+|--stop_sequence|||
+|--quality_score|||
 
 
 ## Tool Options
