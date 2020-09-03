@@ -1,5 +1,3 @@
-# Set-Up
-
 Since, at this stage this is a command-line tool, there are several steps to take before you run it on your computer.
 
 ## 1. Clone The Tool Repository
