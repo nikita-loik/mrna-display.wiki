@@ -37,4 +37,9 @@ Move it to some preferred location on your computer, and unzip it.
 You will see many lines output in your terminal — hopefully, none of them matter, except the last one.
 
 If everything runs successfully the last line should read<br/>
-**===VIRTUAL ENVIRONMENT SET UP===**
+`===VIRTUAL ENVIRONMENT SET UP===`
+
+
+In the process two directories are created:
+* containing virtual environment — in the tool's repository — **mrna-display-master/.venv_mrna_display/**
+* containing ipython kernel — in libraries directory — **~/Library/Jupyter/kernels/mrna_display_py/**
