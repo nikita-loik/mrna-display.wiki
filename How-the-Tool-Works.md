@@ -8,7 +8,7 @@
 To run the tool you need to provide certain information using the command tags.
 |tag|example|explanation|
 |:--|:-:|:--|
-|--data_path||path to directory with mRNA-display NGS data|
+|--data_path||path to directory with data|
 |--base_cycle||reference cycle for mRNA-display|
 |--n_top_peptides||number of peptides to be considered|
 |--file_name||name included in all generated files names|
