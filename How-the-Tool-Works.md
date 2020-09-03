@@ -19,8 +19,6 @@ To run the tool you need to provide certain information using the command tags.
 |--quality_score|threshold quality score|`29`|
 ### Comments & Suggestions
 **--file_name**<br/>
-It may be better to include some information on mRNA-display settings here.
-**e.g.** `library_target`
 **NB!** date of mRNA-display analysis is automatically included in all the output file names.
 
 ## Tool Options
