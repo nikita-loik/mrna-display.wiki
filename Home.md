@@ -4,4 +4,4 @@ This should help you set up, use, and remove (hopefully you don't come to that p
 * [How Does the Tool Work]()
 * [Set Up the Tool]()
 * [Use the Tool]()
-* [Remove the Tool]()
+* [Remove the Tool](https://github.com/nikita-loik/mrna-display/wiki/Remove-the-Tool)
