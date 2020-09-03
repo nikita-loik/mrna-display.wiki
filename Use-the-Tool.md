@@ -1,6 +1,6 @@
 All the operations here are performed from a terminal command line inside the tool repository.
 
-# 1. Activate the Virtual Environment
+## 1. Activate the Virtual Environment
 
 1. open the terminal:<br/>
 **on mac** `⌘ + Space` — `terminal`
@@ -12,6 +12,6 @@ All the operations here are performed from a terminal command line inside the to
 `source .venv_mrna_display/bin/activate`<br/>
 **NB!** you should have virtual environment set up.
 
-# 2. Activate the Virtual Environment
+## 2. Activate the Virtual Environment
 
-# 3. Deactivate the Virtual Environment
+## 3. Deactivate the Virtual Environment
