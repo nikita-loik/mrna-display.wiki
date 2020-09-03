@@ -1,9 +1,5 @@
 **Table of Contents**
-* [**Tool Setup**](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches)
-1. [Objectives](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches#objectives)
-* [Overall Objectives](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches#overall-objectives)
-* [Operational Objectives](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches#operational-objectives)
-2. [Data Sources](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches#data-sources)
-  * [Third-Party Data](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches#third-party-data)
-  * [Google-Search Crawling](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches#google-search-crawling)
-    * [Cron Job Setup](https://github.com/fromAtoB/core-ds/wiki/Paid-&-Organic-Searches#cron-job-setup)
+1. [How the Tool Works](https://github.com/nikita-loik/mrna-display/wiki/How-the-Tool-Works)
+2. [Set Up the Tool](https://github.com/nikita-loik/mrna-display/wiki/Set-Up-the-Tool)
+3. [Use the Tool](https://github.com/nikita-loik/mrna-display/wiki/Use-the-Tool)
+4. [Remove the Tool](https://github.com/nikita-loik/mrna-display/wiki/Remove-the-Tool)
