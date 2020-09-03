@@ -1,1 +1,1 @@
-Welcome to the mrna-display wiki!
+This provides a step-by-step explanation on how to set up and use this command-line tool to analyse and visualise mRNA-display using NGS (next generation sequencing) data.
