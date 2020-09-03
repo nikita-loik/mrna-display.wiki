@@ -24,8 +24,7 @@ Move it to some preferred location on your computer, and unzip it.
 * to check what **shell** you are using run<br/>
 `echo $SHELL`
 * to check the **shell** in the code run<br/>
-`head -n1 scripts_shell/get_venv.sh`
-
+`head -n1 scripts_shell/get_venv.sh`<br/><br/>
 **IF!** they don't match, edit the first line of **mrna-display-master/scripts_shell/get_venv.sh**.
 
 4. to set-up virtual environment run<br/>
