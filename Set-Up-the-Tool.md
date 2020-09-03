@@ -30,11 +30,11 @@ Move it to some preferred location on your computer, and unzip it.
 
 4. to set-up virtual environment run<br/>
 `make venv_get`<br/>
+**NB!** this may take a while.
 
-**NB!** this may take a while.<br/>
-You will see many lines output in your terminal — hopefully, none of them matter, except the last one.
-
-If everything runs successfully the last line should read<br/>
+You will see many lines output in your terminal.<br/>
+Hopefully, none of them matter, except the last one.<br/>
+The last line should read:<br/>
 `===VIRTUAL ENVIRONMENT SET UP===`
 
 
