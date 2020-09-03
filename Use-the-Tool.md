@@ -15,3 +15,4 @@ All the operations here are performed from a terminal command line inside the to
 ## 2. Activate the Virtual Environment
 
 ## 3. Deactivate the Virtual Environment
+`deactivate`<br/>
