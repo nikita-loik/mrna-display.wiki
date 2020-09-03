@@ -9,7 +9,7 @@ To run the tool you need to provide certain information using the command tags.
 |tag|explanation|example|
 |:--|:--|:--|
 |--data_path|path to directory with data|`mrna_display/ngs_data/`|
-|--base_cycle|reference cycle for mRNA-display|`1` to `99`|
+|--base_cycle|reference cycle for mRNA-display|`1` to `99` — usually maximum available|
 |--n_top_peptides|number of peptides to be considered|`20`|
 |--file_name|name used in analytics files names|`target_library`|
 |--cdna_min_length|minimum expected cDNA length|`24`|
