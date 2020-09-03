@@ -6,17 +6,17 @@
 
 ## Tool Settings
 To run the tool you need to provide certain information using the command tags.
-|tag|explanation|
-|:--|:--|
-|--data_path|path to directory with data|
-|--base_cycle|reference cycle for mRNA-display|
-|--n_top_peptides|number of peptides to be considered|
-|--file_name|name used in analytics files names|
-|--cdna_min_length|minimum expected cDNA length|
-|--cdna_max_length|maximum expected cDNA length|
-|--start_sequenc|start sequence|
-|--stop_sequence|stop sequence|
-|--quality_score|threshold quality score|
+|tag|explanation|example|
+|:--|:--|:--|
+|--data_path|path to directory with data|`mrna_display/ngs_data/`|
+|--base_cycle|reference cycle for mRNA-display|`1`|
+|--n_top_peptides|number of peptides to be considered|`20`|
+|--file_name|name used in analytics files names|`library_target`|
+|--cdna_min_length|minimum expected cDNA length|`24`|
+|--cdna_max_length|maximum expected cDNA length|`36`|
+|--start_sequence|start sequence|`TAATACGACTCACTATAGGGTTAACTTTAAGAAGGAGATATACATATG`|
+|--stop_sequence|stop sequence|`TGCGGCAGCGGCAGCGGCAGCTAGGACGGGGGGCGGAAA`|
+|--quality_score|threshold quality score|`29`|
 ### Comments & Suggestions
 **--file_name**<br/>
 It may be better to include some information on mRNA-display settings here.
