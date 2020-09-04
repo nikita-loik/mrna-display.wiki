@@ -12,10 +12,13 @@ NGS data often comes as so called FASTQ files, which are simple text files norma
 
 It is expected that all files for the analysis of one mRNA display are placed in the same directory.
 It is also expected that file names end with cycle number in double-digit format.
->ngs_data
->>target_library_01.fastq<br/>
->target_library_02.fastq<br/>
->>target_library_03.fastq
+
+```shell
+|-- ngs_data
+|   |-- target_library_01.fastq
+|   |-- target_library_02.fastq
+|   |-- target_library_03.fastq
+```
 
 ## What does the output look like?
 
