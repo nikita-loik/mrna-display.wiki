@@ -26,6 +26,7 @@ All the operations here are performed from a terminal command line inside the to
 |   |-- NAME_01.fastq
 |   |-- NAME_02.fastq
 |   |-- NAME_03.fastq
+```
 
 ### * Tool Settings
 To run the tool you need to provide certain information using the command tags.
