@@ -21,7 +21,7 @@ It is also expected that file names end with cycle number in double-digit format
 ```
 
 ## What does the output look like?
-The output consists of the following documents:
+The output consists of 6 documents:
 |document name|document type|
 |:--|:-:|
 |DATE_display_summary_NAME|.png|
@@ -31,42 +31,10 @@ The output consists of the following documents:
 |DATE_dna_mutants_CYCLE_NAME|.png|
 |DATE_dna_mutants_NAME|.csv|
 
+DATE shows the date, when the analysis was run and is in the format YYYYMMDD (hopefully, it helps easily sort the files).<br/>
+NAME shows the custom name specified in the settings.<br/>
+CYCLE shows the base cycle also specified in settings.<br/>
 
 ## How to understand the output?
 
 **sample_input** — data is from the original research. mRNA-display was performed against active biotin-tagged human recombinant PHD2 immobilised on M-280 streptavidin magnetic beads. cDNA library was assembled from five libraries combined at equimolar ratios with random region varying from (NNK)8 to (NNK)12 (cDNA total length varying from 111 to 123 nucleotides, respectively). Original library diversity was estimated 10<sup>12</sup>-10<sup>14</sup> unique cDNA sequences, each present at 1 to 100 copies.
-
-## Prerequisites
-
-
-## Tool Settings
-To run the tool you need to provide certain information using the command tags.
-|tag|explanation|example|
-|:--|:--|:--|
-|--data_path|path to directory with data|`mrna_display/ngs_data/`|
-|--base_cycle|reference cycle for mRNA-display|`1` to `99` — usually maximum available|
-|--n_top_peptides|number of peptides to be considered|`20`|
-|--file_name|name used in analytics files names|`target_library`|
-|--cdna_min_length|minimum expected cDNA length|`24`|
-|--cdna_max_length|maximum expected cDNA length|`36`|
-|--start_sequence|start sequence|`TAATACGACTCACTATAGGGTTAACTTTAAGAAGGAGATATACATATG`|
-|--stop_sequence|stop sequence|`TGCGGCAGCGGCAGCGGCAGCTAGGACGGGGGGCGGAAA`|
-|--quality_score|threshold quality score|`29`|
-### Comments & Suggestions
-**--file_name**<br/>
-**NB!** date of mRNA-display analysis is automatically included in all the output file names.
-
-## Example
-
-```shell
-python scripts_py/analyse_mrna_display.py \
---data_path sample_input \
---base_cycle 6 \
---n_top_peptides 20 \
---file_name phd2_nnk \
---cdna_min_length 24 \
---cdna_max_length 36 \
---start_sequence TAATACGACTCACTATAGGGTTAACTTTAAGAAGGAGATATACATATG \
---stop_sequence TGCGGCAGCGGCAGCGGCAGCTAGGACGGGGGGCGGAAA \
---quality_score 29
-```
