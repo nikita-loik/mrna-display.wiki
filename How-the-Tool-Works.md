@@ -26,7 +26,7 @@ To run the tool you need to provide certain information using the command tags.
 ```shell
 python scripts_py/analyse_mrna_display.py \
 --data_path sample_input \
---base_cycle 1 \
+--base_cycle 6 \
 --n_top_peptides 20 \
 --file_name phd2_nnk \
 --cdna_min_length 24 \
