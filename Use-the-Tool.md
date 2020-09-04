@@ -23,9 +23,9 @@ All the operations here are performed from a terminal command line inside the to
 
 ```shell
 |-- ngs_data
-|   |-- target_library_01.fastq
-|   |-- target_library_02.fastq
-|   |-- target_library_03.fastq
+|   |-- NAME_01.fastq
+|   |-- NAME_02.fastq
+|   |-- NAME_03.fastq
 
 ### * Tool Settings
 To run the tool you need to provide certain information using the command tags.
