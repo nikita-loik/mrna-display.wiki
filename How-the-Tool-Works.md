@@ -14,7 +14,7 @@ It is expected that all files for the analysis of one mRNA display are placed in
 It is also expected that file names end with cycle number in double-digit format.
 >ngs_data
 >>target_library_01.fastq<br/>
->>target_library_02.fastq<br/>
+>target_library_02.fastq<br/>
 >>target_library_03.fastq
 
 ## What does the output look like?
