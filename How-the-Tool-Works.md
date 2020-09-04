@@ -32,8 +32,8 @@ The output consists of 6 documents:
 |DATE_dna_mutants_NAME|.csv|
 
 DATE shows the date, when the analysis was run and is in the format YYYYMMDD (hopefully, it helps easily sort the files).<br/>
-NAME shows the custom name specified in the settings.<br/>
-CYCLE shows the base cycle also specified in settings.<br/>
+NAME shows the custom name specified in the [tool settings](https://github.com/nikita-loik/mrna-display/wiki/Use-the-Tool#tool-settings).<br/>
+CYCLE shows the base cycle also specified in [tool settings](https://github.com/nikita-loik/mrna-display/wiki/Use-the-Tool#tool-settings).<br/>
 
 ## How to understand the output?
 
