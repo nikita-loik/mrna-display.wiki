@@ -1,3 +1,18 @@
+## Where does the data come from?
+
+This tool relies on the NGS data collected at the end of every cycle of mRNA display.
+Every such NGS file is a snapshot of some fraction of your mRNA library at a given point.
+Such snapshots of a random fraction of a library allow us to judge about the composition of the complete library.
+If we collect snapshots of the library after every cycle of its evolution, we can pretty much record the evolution.
+In my view, collection of such detailed snapshots should be the back-bone of the modern mRNA display.
+
+## What does the data look like?
+
+NGS data often comes as so called FASTQ files, which are simple text files normally with **.fastq** extension. On occasion, they might have **.txt** extension. Both **.fastq** and **.txt** extensions can be processed by this tool.
+
+## What does the output look like?
+
+## How to understand the output?
 
 **sample_input** — data is from the original research. mRNA-display was performed against active biotin-tagged human recombinant PHD2 immobilised on M-280 streptavidin magnetic beads. cDNA library was assembled from five libraries combined at equimolar ratios with random region varying from (NNK)8 to (NNK)12 (cDNA total length varying from 111 to 123 nucleotides, respectively). Original library diversity was estimated 10<sup>12</sup>-10<sup>14</sup> unique cDNA sequences, each present at 1 to 100 copies.
 
