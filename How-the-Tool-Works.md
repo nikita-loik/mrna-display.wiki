@@ -21,6 +21,15 @@ It is also expected that file names end with cycle number in double-digit format
 ```
 
 ## What does the output look like?
+The output consists of the following documents:
+|document name|document type|
+|DATE_display_summary_NAME|.png|
+|DATE_display_summary_NAME|.csv|
+|DATE_peptide_families_NAME|.png|
+|DATE_peptide_families_NAME|.csv|
+|DATE_dna_mutants_CYCLE_NAME|.png|
+|DATE_dna_mutants_NAME|.csv|
+
 
 ## How to understand the output?
 
