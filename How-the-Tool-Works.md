@@ -10,6 +10,13 @@ In my view, collection of such detailed snapshots should be the back-bone of the
 
 NGS data often comes as so called FASTQ files, which are simple text files normally with **.fastq** extension. On occasion, they might have **.txt** extension. Both **.fastq** and **.txt** extensions can be processed by this tool.
 
+It is expected that all files for the analysis of one mRNA display are placed in the same directory.
+It is also expected that file names end with cycle number in double-digit format.
+>ngs_data
+>>target_library_01.fastq
+>>target_library_02.fastq
+>>target_library_03.fastq
+
 ## What does the output look like?
 
 ## How to understand the output?
