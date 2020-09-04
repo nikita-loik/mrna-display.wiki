@@ -15,9 +15,9 @@ It is also expected that file names end with cycle number in double-digit format
 
 ```shell
 |-- ngs_data
-|   |-- target_library_01.fastq
-|   |-- target_library_02.fastq
-|   |-- target_library_03.fastq
+|   |-- NAME_01.fastq
+|   |-- NAME_02.fastq
+|   |-- NAME_03.fastq
 ```
 
 ## What does the output look like?
