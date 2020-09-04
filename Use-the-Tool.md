@@ -10,7 +10,7 @@ All the operations here are performed from a terminal command line inside the to
 
 * to activate virtual environment, run:<br/>
 `source .venv_mrna_display/bin/activate`<br/>
-**NB!** you should have virtual environment set up.
+**NB!** you should have [virtual environment set up](https://github.com/nikita-loik/mrna-display/wiki/Set-Up-the-Tool#2-set-up-the-environment).
 
 ## 2. Run the Tool
 * to get help on the tool, run:<br/>
