@@ -16,7 +16,7 @@ All the operations here are performed from a terminal command line inside the to
 * to get help on the tool, run:<br/>
 `python scripts_py/analyse_mrna_display.py --help`
 
-### * Prerequisites
+### Prerequisites
 
 * The NGS .fastq or .txt files are placed in one directory.
 * File names end with cycle number in double-digit format.
@@ -28,7 +28,7 @@ All the operations here are performed from a terminal command line inside the to
 |   |-- NAME_03.fastq
 ```
 
-### * Tool Settings
+### Tool Settings
 To run the tool you need to provide certain information using the command tags.
 |tag|explanation|example|
 |:--|:--|:--|
