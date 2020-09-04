@@ -45,7 +45,7 @@ To run the tool you need to provide certain information using the command tags.
 **--file_name**<br/>
 **NB!** date of mRNA-display analysis is automatically included in all the output file names.
 
-## Example
+### Example
 
 ```shell
 python scripts_py/analyse_mrna_display.py \
