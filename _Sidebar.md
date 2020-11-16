@@ -5,4 +5,4 @@
 4. [Remove the Tool](https://github.com/nikita-loik/mrna-display/wiki/Remove-the-Tool)
 
 
-[Data](https://github.com/nikita-loik/mrna-display/wiki/Data)
+[Experimental Data](https://github.com/nikita-loik/mrna-display/wiki/Experimental-Data)
