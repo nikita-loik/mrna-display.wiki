@@ -7,4 +7,4 @@ The wiki provides a step-by-step explanation on
 3. [how to use it](https://github.com/nikita-loik/mrna-display/wiki/Use-the-Tool)
 4. [how to remove it](https://github.com/nikita-loik/mrna-display/wiki/Remove-the-Tool) (though, I hope it never comes to this :) ).
 
-It also provide description of [experimental data](https://github.com/nikita-loik/mrna-display/wiki/Experimental-Data)
+It also provide description of [experimental data](https://github.com/nikita-loik/mrna-display/wiki/Experimental-Data), and text of [the paper on mRNA display mechanism](https://github.com/nikita-loik/mrna-display/blob/master/mrna_display_and_its_mechanism.pdf).
