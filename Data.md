@@ -1,5 +1,3 @@
-# Data
-
 Data shown in this project was collected during the selection against [PHD2](https://en.wikipedia.org/wiki/EGLN1) using NNK-library.
 All the experiments were performed by [Nikita Loik](https://www.linkedin.com/in/nikita-loik/) in [Suga Laboratory](https://www.chem.s.u-tokyo.ac.jp/users/bioorg/English/index.html) and [Lane Laboratory](https://ki.se/en/mtc/david-lane-group).
 The project was funded by [Japan Society for the Promotion of Science](https://www.jsps.go.jp/).
