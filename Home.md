@@ -1,4 +1,4 @@
-This is a command-line python [tool](https://github.com/nikita-loik/mrna-display) for the analysis and visualisation of mRNA-display based on NGS (next generation sequencing) data.
+This is a command-line python tool for monitoring, analysis and visualisation of NGS (next generation sequencing) data derived from [directed evolution](https://en.wikipedia.org/wiki/Directed_evolution) experiments, including [mRNA display](https://en.wikipedia.org/wiki/MRNA_display) and [phage display](https://en.wikipedia.org/wiki/Phage_display).
 
 This wiki provides a step-by-step explanation on **how the tool works**, how to **set it up**, **use it** and **remove it**.
 
